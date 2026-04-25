@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "cloudinary": "^2.9.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.5.0",
+    "multer": "^2.1.1",
+    "nodemon": "^3.1.14",
+    "streamifier": "^0.1.1"
+  },
+  "name": "backend-foodapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
